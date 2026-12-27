@@ -1,0 +1,1 @@
+# sovremeni_tech
